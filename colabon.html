@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colab On</title>
+    <link rel="stylesheet" href="colabon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sunroll&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+
+    <!-- Script do Spline (apenas uma vez aqui ou no final do body) -->
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.0/build/spline-viewer.js"></script>
+</head>
+
+<body>
+
+    <!-- BOTÃO VOLTAR -->
+    <a href="index.html" class="btn-voltar">← Voltar</a>
+    
+    <!-- ===== HEADER / MENU ===== -->
+    <header>
+        <div class="container-header">
+            <nav>
+                <!-- Menu central -->
+                <ul class="menu menu-center">
+    <li><a href="#introducao">Introdução</a></li>
+    <li><a href="#descobrir">01 Descobrir</a></li>
+    <li><a href="#definir">02 Definir</a></li>
+    <li><a href="#desenvolver">03 Desenvolver</a></li>
+    <li><a href="#entregar">04 Entregar</a></li>
+    <li><a href="#aprendizado">Aprendizados</a></li>
+                </ul>
+            </nav>
+
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+    
+    <!-- ===== CAPA DO PROJETO ===== -->
+    <section id="capa" class="full-screen capa-projeto">
+        <div class="capa-wrapper">
+            <div class="capa-imagem">
+             <img id="capa-colab" src="colab.png" alt="">
+            </div>
+        </div>
+    </section>
+    <!-- ===== HOME / CAPA ===== -->
+
+<!-- ===== INTRODUÇÃO ===== -->
+<section id="introducao">
+  <div class="conteudo">
+    <h2>Introdução</h2><br>
+
+    <p class="title"><strong>Estudo de caso:</strong> Durante minha transição para a carreira de Designer UX/UI, percebi uma dificuldade comum para profissionais iniciantes: encontrar oportunidades reais para aplicar conhecimentos na prática e construir portfólio. Essa lacuna acaba limitando o crescimento e a inserção no mercado. Além disso, muitas ONGs enfrentam desafios para conseguir apoio qualificado em tecnologia e design para suas ações sociais.
+        
+    <br><br>
+    
+    Esse cenário despertou meu interesse em estudar como conectar profissionais iniciantes da área de TI e design a ONGs que precisam de voluntariado qualificado, criando uma oportunidade de troca benéfica para ambos os lados. A partir dessa motivação, desenvolvi o projeto "Colab ON", que será explorado ao longo deste estudo de caso.<br><br>
+
+    <strong>Meu papel:</strong> UX/UI designer.<br>
+    <strong>Plataforma:</strong> Aplicativo Mobile.<br>
+    <strong>Período:</strong> Abril - Junho 2025 (3 meses).<br>
+    <strong>Ferramentas:</strong> Figma, Google Forms e Adobe Photoshop.</p><br>
+  </div>
+</section>
+<!-- ===== FIM INTRODUÇÃO ===== -->
+
+<!--  DESCOBRIR -->
+<section id="descobrir">
+  <div class="conteudo">
+    <h2>Pesquisa</h2>
+
+<h3 id="desk-research">Desk Research</h3>
+<p>Para compreender a presença digital das ONGs no Brasil, primeiro consultei dados sobre o número de organizações ativas, e depois realizei uma análise dos domínios registrados no Registro.br, solicitando o histórico de extensões específicas para o terceiro setor. O objetivo foi identificar se existe uma diferença significativa entre o número de organizações ativas e a quantidade de domínios próprios registrados.<br>
+
+      <br><strong class="custom-title">1. De acordo com o Instituto de Pesquisa Econômica Aplicada (IPEA), em 2023, o país registrou 879.326 organizações da sociedade civil ativas, representando um aumento de 7,8% em relação às 815.677 registradas em 2021.</strong>
+
+        <br><strong>Fonte:</strong> <a href="https://www.ipea.gov.br/portal/categorias/45-todas-as-noticias/noticias/15065-brasil-tem-mais-de-879-mil-organizacoes-da-sociedade-civil-ativas" target="_blank">Ipea</a>    
+     <br><br>
+
+     <strong class="custom-title">2. Segundo o Registro.br, até o momento da consulta, os seguintes números foram registrados para ONGs:
+
+        Total de ONGs com domínio próprio (.org.br + .ong.br + coop.br): 58.500.</strong><br>
+ <strong>Fonte:</strong> <a href="https://registro.br/dominio/estatisticas/" target="_blank">Registro br</a> <br><br>
+
+    <strong class="custom-title">3. Análise dos Dados:</strong>  
+
+    <br><img src="graficopizza.svg" alt="Divisor decorativo" class="graficopizza">
+
+    <p> É importante notar que muitas ONGs não utilizam domínios específicos (.org.br, etc.), adotando outras extensões como .com ou .com.br, ou não possuem site próprio. Para entender essa lacuna e os desafios de presença digital, são essenciais entrevistas qualitativas. Tais conversas poderão investigar as decisões sobre sites e identificar se há demanda por melhorias tecnológicas que possam ser atendidas por voluntários de TI.</p><br><br>
+
+      <h3 id="entrevistas">Entrevistas</h3>
+
+        <p>Para aprofundar as lacunas identificadas na pesquisa de domínio e entender as necessidades reais do meu público, eu realizei entrevistas qualitativas com um Líder de ONG e um Voluntário de TI. A seguir, eu transformei esses insights em Pain Points (Pontos de Dor) e os analisei sob a ótica dos Jobs to be Done (JTBD).
+
+<br><img src="tabelaong.svg" alt="Divisor decorativo" class="tabelaong"></p><br><br>
+
+   <h3 id="persona">Persona</h3>
+
+        <p>Para representar de forma mais realista os usuários envolvidos na plataforma, foram criadas duas personas, baseadas em pesquisas e entrevistas qualitativas.
+
+        <img src="ong.png" alt="Divisor decorativo" class="ong">
+        <img src="voluntario.png" alt="Divisor decorativo" class="voluntario"></p>
+  </div>
+</section>
+<!--  FIM DESCOBRIR -->
+
+<!--  DEFINIR -->
+<section id="definir">
+  <div class="conteudo">
+    <h2>Definição do Problema</h2><br>
+
+    <p>Na entrevista com a ONG, percebi que ela depende muito das redes sociais, mas enfrenta dificuldades com o alcance limitado e a gestão manual das doações e adoções. A ONG usa principalmente o celular e precisa de algo simples e prático para organizar tudo num só lugar.<br> Com um voluntário de TI, notei que falta uma plataforma clara e centralizada para encontrar vagas, com boa comunicação e agendamento fácil. Ele também prefere usar o celular, mas precisa de um espaço que facilite o voluntariado de verdade. Com esses aprendizados, entendi que o principal problema é a falta de uma plataforma integrada que conecte ONGs e voluntários de forma eficiente e acessível.
+    </p>
+  </div>
+</section>
+<!--  FIM DEFINIR -->
+
+<!--  DESENVOLVER -->
+<section id="desenvolver">
+  <div class="conteudo">
+
+    <h2>Desenvolver</h2>
+
+<h3 id="arquitetura">Arquitetura da informação</h3>
+<p>Com a definição do problema disso criei a estrurura de todo aplicativo e fluxos de uso para que na hora de criar o wireframe eu já tivesse um “guia” para criar todas telas.</p>
+<img src="arquitetura.svg" class="arquitetura"><br><br>
+
+<h3 id="userflow">UserFlow:</h3>
+<p>Depois disso criei a estrurura de todo aplicativo e fluxos de uso para que na hora de criar o wireframe eu já tivesse um “guia” para criar todas telas.</p>
+<img src="userflow.svg" class="userflow"><br><br>
+
+<h3 id="wireframe">Wireframe</h3>
+    <p>Desenvolvi o Wireframe de Média Fidelidade, priorizando a estrutura e a hierarquia de forma clara. Nesses esboços, eu apresento o layout com maior precisão, definindo os elementos essenciais antes da aplicação final do visual (UI).</p>
+    <img src="wireframes.png" class="wireframes">
+</div>
+</section>
+<!--  FIM DESENVOLVER -->
+
+<!--  ENTREGAR -->
+<section id="entregar">
+  <div class="conteudo">
+    
+<section id="aprendizados">
+  <div class="conteudo">
+    <h2>Entregar</h2><br>
+    <h3 id="definicaovisual">Definição visual</h3>
+    <img src="carrossel.png" class="carrossel"><br><br>
+
+        <h3 id="componentes">Componentes</h3>
+    <img src="componentes.svg" class="componentes">
+</div>
+  <h3>Protótipo</h3>
+  <iframe 
+  class="figma-prototipo"
+  src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/proto/RjRYmWIYcL3luKEXKiCYPq/Design-UX-UI---Codigo-Certo-2025?page-id=0%3A1&node-id=517-718&viewport=402%2C142%2C0.15&scaling=scale-down&content-scaling=fixed&starting-point-node-id=517%3A718" 
+  allowfullscreen>
+</iframe>
+    </div>
+  </div>
+</section>
+<!--  FIM ENTREGAR -->
+
+<!--  APRENDIZADO -->
+<section id="aprendizado">
+  <div class="conteudo">
+    <h2>Aprendizados:</h2>
+                  <p>Aprimorei minhas habilidades técnicas ao explorar ativamente novas abordagens e integrar o Figma em meu fluxo de trabalho, resultando na criação de interfaces mais funcionais e visualmente aprimoradas. <br>Estruturei e otimizei todo o meu processo de UX/UI, desde a pesquisa inicial até a entrega do protótipo final, garantindo um fluxo de trabalho mais eficiente e organizado. <br>Por fim, fortaleci minha capacidade de transformar feedbacks em ações práticas, priorizando a perspectiva do usuário para desenvolver soluções mais funcionais e verdadeiramente empáticas.</p>
+  </div>
+</section>
+<!--  FIM APRENDIZADO -->
+
+
+    <!-- ===== RODAPÉ ===== -->
+<footer class="footer-portfolio">
+  <p class="footer-text">© 2025 Mariana Oliveira • UX/UI Designer</p>
+  <div class="footer-links">
+    <a href="https://www.linkedin.com/in/marianacadeoli?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BWlkqWf9VRRiX%2FheYQoZYyA%3D%3D" target="_blank">
+      <i class="fab fa-linkedin"></i>
+    </a>
+    <a href="https://wa.me/5516997311265" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="https://www.behance.net/marianacadeoli" target="_blank">
+      <i class="fab fa-behance"></i>
+    </a>
+    <a href="mailto:mari_oliveira99@icloud.com">
+      <i class="fas fa-envelope"></i>
+    </a>
+  </div>
+</footer>
+    <!-- ===== FIM RODAPÉ ===== -->
+
+    <!-- Script do menu toggle -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,744 @@
+/* ==================== RESET ==================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Urbanist', sans-serif;
+    background-color: #a4a4a4;
+    color: #111;
+}
+
+/* ==================== HEADER ==================== */
+header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.container-header {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+    position: relative;
+}
+
+.menu-center {
+    display: flex;
+    gap: 25px;
+    padding: 12px 25px;  /* AQUI !!! aumenta o primeiro valor */
+    background: rgba(0, 0, 0, 0.152);
+    backdrop-filter: blur(10px);
+    border-radius: 50px;
+}
+
+.menu-center a {
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 30px;
+    transition: 0.2s ease-in-out;
+}
+
+.menu-center a:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.menu-right {
+    position: absolute;
+    right: 20px;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul.menu li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul {
+    list-style: none;
+}
+
+/* ==================== SEÇÕES FULL SCREEN ==================== */
+.full-screen {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+}
+
+/* ==================== HOME / CAPA ==================== */
+.home-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+.home-content {
+    flex: 1;
+    text-align: left;
+    z-index: 10;
+    padding-top: 40px;
+    gap: 20px; /* controla o espaçamento entre h1, p e o botão */
+}
+
+.home-content h1 {
+    font-size: 4.4rem;
+    font-family: 'Sunroll', sans-serif;
+    font-weight: 200;
+    white-space: nowrap;
+    color: #fff;
+}
+
+.home-content p {
+    font-size: 2.2rem;
+    color: #fff;
+    font-family: 'Urbanist', sans-serif;
+    margin: 0 0 25px 0;
+    font-weight: 200; /* esse sim deixa mais grossinho */
+}
+
+/* ==================== CORES DAS SEÇÕES ==================== */
+#home { background-color: #101010; }
+#projetos { background-color: #101010; color: #111; }
+#sobre { background-color: #7245a2; color: #111; }
+#curriculo { background-color: #101010; color: #111; }
+
+/* ===== CAPA DO PROJETO ===== */
+.capa-projeto {
+    position: relative;
+    background-color: #101010;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    z-index: 0; /* garante que fique atrás do header */
+}
+
+.capa-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    height: 100%;
+}
+
+.capa-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* mantém proporção e cobre o container */
+    display: block;
+    transform: scale(1.5) translateY(-34px);
+    transition: transform 0.5s ease; /* opcional, efeito suave */
+}
+
+/* ===== SESSÃO INTRODUÇÃO ===== */
+#introducao {
+    background-color: #7938E6;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.timeline {
+  width: 52%; /* ajuste o valor conforme o tamanho desejado */
+  height: auto; /* mantém a proporção */
+  display: block;
+  margin: 20px auto; /* centraliza */
+}
+
+#introducao strong {
+  color: #ffffff; /* amarelo suave que contrasta bem com o roxo */
+  font-weight: 1000;
+}
+
+#introducao h2 {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+#introducao p {
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto 20px;
+    text-align: justify;
+    color: #ffffff;
+}
+
+/* ==================== PESQUISA ==================== */
+#descobrir {
+    background-color: #EDEDED;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.grafico{
+  width: 38%; /* ajuste o valor conforme o tamanho desejado */
+  height: auto; /* mantém a proporção */
+  display: block;
+  margin: 20px auto; /* centraliza */
+}
+
+.frases {
+  width: 80%; /* ajuste o valor conforme o tamanho desejado */
+  height: auto; /* mantém a proporção */
+  display: block;
+  margin: 20px auto; /* centraliza */
+}
+
+#descobrir h2 {
+    color: #7938E6;
+    margin-bottom: 20px;
+    font-weight: 1000;
+}
+
+#descobrir p {
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto 20px;
+    text-align: justify;
+    color: #1c1c1c;
+}
+
+/* ==================== DEFINIÇÃO ==================== */
+#definir {
+    background-color: #EDEDED;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+#definir h2 {
+    color: #7938E6;
+    margin-bottom: 20px;
+    font-weight: 1000;
+}
+
+#definir p {
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto 20px;
+    text-align: justify;
+    color: #1c1c1c;
+}
+
+/* ==================== DESENVOLVER ==================== */
+#desenvolver {
+    background-color: #EDEDED;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.wireframes {
+  width: 50%; /* ajuste o valor conforme o tamanho desejado */
+  height: auto; /* mantém a proporção */
+  display: block;
+  margin: 20px auto; /* centraliza */
+}
+
+.validacao {
+  width: 50%; /* ajuste o valor conforme o tamanho desejado */
+  height: auto; /* mantém a proporção */
+  display: block;
+  margin: 20px auto; /* centraliza */
+}
+
+#desenvolver h2 {
+    color: #7938E6;
+    margin-bottom: 20px;
+    font-weight: 1000;
+}
+
+#desenvolver p {
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto 20px;
+    text-align: justify;
+    color: #1c1c1c;
+}
+
+.cuida {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+}
+
+.fundo-apos-seta {
+  background-color: #A78BFA;
+  width: 100%;
+  padding: 0 0 0px 0; /* zero em cima, 60px embaixo */
+  display: flex;
+  justify-content: center;
+}
+
+.fundo-apos-seta2 {
+  background-color: #FF8E3C; /* pode ser a mesma cor ou outra */
+  width: 100%;
+  padding: 0 0 0px 0; /* zero em cima, 60px embaixo */
+  display: flex;
+  justify-content: center;
+}
+
+.fundo-apos-seta,
+.fundo-apos-seta2,
+.fundo-apos-seta * ,
+.fundo-apos-seta2 * {
+    margin-top: 0 !important;
+}
+
+#entregar .titulo-forte {
+  color: #1c1c1c;   /* cor desejada */
+  margin-bottom: -10px; /* dá um espaço antes da lista */
+}
+
+#entregar ul li {
+  color: #1c1c1c; /* coloque a cor que quiser */
+}
+
+.design {
+  width: 60%;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+}
+
+/* FUNDO PARA O telas.svg */
+.telas {
+  width: 80%;
+  height: auto;
+  display: block;
+  margin: 40px auto;
+  padding: 20px;          /* espaço interno */
+  border-radius: 20px;    /* opcional */
+}
+
+#entregar .conteudo {
+    margin: 0 auto;
+    text-align: center; /* centraliza o conteúdo geral */
+}
+
+#entregar h2 {
+    color: #7938E6;
+    margin-bottom: 20px;
+    font-weight: 800px;
+}
+
+#entregar p {
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto 20px;
+    text-align: justify;
+    color: #1c1c1c;
+}
+
+/* garante que parágrafos e listas fiquem à esquerda */
+#entregar .conteudo p,
+#entregar .conteudo ul {
+  text-align: left;
+}
+
+/* força a lista a se alinhar à esquerda do container */
+#entregar ul {
+  display: block;
+  margin: 10px 0 10px 50px; /* desloca um pouco pra dentro */
+  padding-left: 20px; 
+  list-style-position: outside; /* deixa as bolinhas visíveis */
+}
+
+.titulo-forte {
+  font-weight: 900; /* 400 = normal, 700 = bold, 900 = extra-bold */
+  color: #1c1c1c;
+}
+
+/* ==================== ENTREGAR ==================== */
+#entregar strong {
+  color: #1c1c1c; /* amarelo suave que contrasta bem com o roxo */
+  font-weight: 1000;
+}
+
+#entregar .titulo-forte {
+  color: #1c1c1c;   /* cor desejada */
+  margin-bottom: -10px; /* dá um espaço antes da lista */
+}
+
+#entregar .titulo-forte2 {
+  color: #7938E6;   /* cor desejada */
+  margin-bottom: -10px; /* dá um espaço antes da lista */
+  font-weight: 1000; /* 400 = normal, 700 = bold, 900 = extra-bold */
+  text-align: center;
+  width: 100%; /* garante que ocupe toda a largura do container */
+}
+
+/* garante que parágrafos e listas fiquem à esquerda */
+#entregar .conteudo p,
+#entregar .conteudo ul {
+  text-align: left;
+}
+
+/* força a lista a se alinhar à esquerda do container */
+#entregar ul {
+  display: block;
+  margin: 10px 0 10px 50px; /* desloca um pouco pra dentro */
+  padding-left: 20px; 
+  list-style-position: outside; /* deixa as bolinhas visíveis */
+}
+
+#entregar {
+    background-color: #EDEDED;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.tabledesktop {
+  width: 60%; /* ajuste o valor conforme o tamanho desejado */
+  height: auto; /* mantém a proporção */
+  display: block;
+  margin: 20px auto; /* centraliza */
+}
+
+.handoff {
+  width: 70%; /* ajuste o valor conforme o tamanho desejado */
+  height: auto; /* mantém a proporção */
+  display: block;
+  margin: 20px auto; /* centraliza */
+}
+
+.tablemobile {
+  width: 60%; /* ajuste o valor conforme o tamanho desejado */
+  height: auto; /* mantém a proporção */
+  display: block;
+  margin: 20px auto; /* centraliza */
+}
+
+/* ==================== APRENDIZADO ==================== */
+#aprendizado .titulo-forte {
+  color: #1c1c1c;   /* cor desejada */
+  margin-bottom: -10px; /* dá um espaço antes da lista */
+}
+
+#aprendizado h2 {
+    color: #7938E6;
+    margin-bottom: 20px;
+    font-weight: 800px;
+}
+
+#aprendizado p {
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto 20px;
+    text-align: justify;
+    color: #1c1c1c;
+}
+
+#aprendizado ul li {
+  color: #1c1c1c; /* coloque a cor que quiser */
+}
+
+#aprendizado {
+    background-color: #EDEDED;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* Conteúdo dentro do fundo continua centralizado */
+.fundo-apos-seta2 .conteudo {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: left; /* ou center se quiser */
+}
+
+#aprendizado .conteudo {
+    margin: 0 auto;
+    text-align: center; /* centraliza o conteúdo geral */
+}
+
+/* garante que parágrafos e listas fiquem à esquerda */
+#aprendizado .conteudo p,
+#aprendizado .conteudo ul {
+  text-align: left;
+}
+
+/* força a lista a se alinhar à esquerda do container */
+#aprendizado ul {
+  display: block;
+  margin: 10px 0 10px 50px; /* desloca um pouco pra dentro */
+  padding-left: 20px; 
+  list-style-position: outside; /* deixa as bolinhas visíveis */
+}
+
+.titulo-forte {
+  font-weight: 900; /* 400 = normal, 700 = bold, 900 = extra-bold */
+  color: #1c1c1c;
+}
+
+#aprendizado {
+  min-height: 100vh; /* garante altura pelo menos igual à tela */
+  background-color: #EDEDED;
+  padding: 80px 20px;
+  box-sizing: border-box;
+}
+
+/* RODAPÉ */
+.footer-portfolio {
+    backdrop-filter: blur(10px);
+  color: #fff;
+  text-align: center;
+  padding: 25px 20px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.footer-text{
+  font-size: 1rem;
+}
+
+.footer-links a {
+  color: #fff;
+  font-size: 1rem;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.footer-links i {
+    font-size: 18px; /* diminui o tamanho dos ícones */
+}
+
+.footer-links a:hover {
+  transform: scale(1.2);
+}
+
+.btn-voltar {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+    background: rgba(0, 0, 0, 0.152);
+    backdrop-filter: blur(10px);
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  z-index: 9999;
+  transition: 0.3s;
+}
+
+.btn-voltar:hover {
+  transform: scale(1.08);
+}
+
+/* ==================== RESPONSIVO HOME ==================== */
+@media (max-width: 900px) {
+    .home-wrapper {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px; /* reduz o espaçamento entre conteúdo e Spline */
+        padding: 20px;
+    }
+
+    .home-content {
+        margin-bottom: 20px;
+        transform: scale(1); /* remove qualquer scale exagerado */
+        text-align: center;
+    }
+
+    .home-spline {
+        width: 100%;
+        height: 250px; /* altura menor, mas ainda visível */
+    }
+
+    .home-content h1 {
+        font-size: 2.2rem; /* ajuste mais natural */
+        white-space: normal; /* permite quebrar linha */
+    }
+
+    .home-content p {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 500px) {
+    .home-wrapper {
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .home-content h1 {
+        font-size: 1.8rem;
+    }
+
+.full-screen {
+    min-height: 100vh;       /* ocupa a tela inteira */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* centraliza na vertical */
+    align-items: center;     /* centraliza na horizontal */
+    text-align: center;      /* opcional se quiser texto centralizado */
+}
+
+    .home-content p {
+        font-size: 0.95rem;
+    }
+
+    .menu {
+        border-radius: 0 !important;
+    }
+}
+
+/* ==================== MENU TOGGLE (MOBILE) ==================== */
+@media (max-width: 768px) {
+    /* Menu central mobile */
+    nav ul.menu-center {
+        position: fixed;
+        top: 0;
+        left: -100%; /* escondido fora da tela */
+        height: 100vh;
+        width: 70%; /* largura do menu mobile */
+        background-color: rgba(0,0,0,0.9); /* fundo escuro */
+        flex-direction: column;
+        display: flex;
+        align-items: flex-start;
+        padding-top: 80px; /* espaço para o header */
+        gap: 20px;
+        transition: left 0.3s ease;
+        z-index: 1500;
+    }
+
+    nav ul.menu-center.active {
+        left: 0; /* menu visível */
+    }
+
+    nav ul.menu-center li a {
+        color: #fff;
+        font-size: 1.2rem;
+        padding-left: 20px;
+    }
+
+    /* Esconde o menu direito no mobile */
+    .menu-right {
+        display: none;
+    }
+
+    /* Menu toggle já estava certo */
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        cursor: pointer;
+        gap: 5px;
+        position: absolute;
+        left: 20px;
+        top: 15px;
+        z-index: 2000;
+    }
+
+    .menu-toggle span {
+        width: 25px;
+        height: 3px;
+        background-color: #fff;
+        border-radius: 3px;
+    }
+
+   .btn-voltar {
+        display: none;
+    }
+
+.timeline {
+    width: 100%;
+    margin-left: 0%;
+}
+
+.grafico {
+  width: 95%;
+  margin-left: 0;
+}
+
+.cuida {
+  width: 100%;   /* reduz levemente a largura no mobile */
+  margin-left: 0;
+}
+
+  .frases {
+  width: 100%;
+  margin-left: 0;
+}
+
+  .wireframes {
+  width: 100%;
+  margin-left: 0;
+}
+
+  .validacao {
+  width: 100%;
+  margin-left: 0;
+}
+
+  .design {
+    width: 90%;   /* reduz levemente a largura no mobile */
+    margin: 10px auto; /* diminui o espaço */
+  }
+
+  .telas {
+  width: 100%;
+  margin-left: 0;
+}
+
+  .tablemobile {
+  width: 100%;
+  margin-left: 0;
+}
+
+  .testmobile {
+  width: 100%;
+  margin-left: 0;
+}
+
+  .tabledesktop {
+  width: 100%;
+  margin-left: 0;
+}
+
+  .testdesktop {
+  width: 100%;
+  margin-left: 0;
+}
+
+  .handoff {
+  width: 100%;
+  margin-left: 0;
+}
+}
